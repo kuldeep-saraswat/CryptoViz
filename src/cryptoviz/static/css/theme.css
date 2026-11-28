@@ -1,0 +1,383 @@
+:root {
+    /* ===== Light Theme palette ===== */
+    --light-bg: #eef1f7;
+    --light-bg-rgb: 238, 241, 247;
+    --light-card-bg: #ffffff;
+    --light-card-bg-rgb: 255, 255, 255;
+    --light-text: #0f172a;
+    --light-text-secondary: #64748b;
+    --light-primary: #4f46e5;
+    --light-primary-rgb: 79, 70, 229;
+    --light-secondary: #4338ca;
+    --light-accent: #0ea5e9;
+    --light-danger: #dc2626;
+    --light-success: #16a34a;
+    --light-warning: #d97706;
+    --light-info: #2563eb;
+    --light-border: #e2e8f0;
+    --light-shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+    --light-hover: rgba(15, 23, 42, 0.035);
+    --light-active: rgba(79, 70, 229, 0.08);
+    --light-chart-grid: rgba(15, 23, 42, 0.06);
+    --light-overlay: rgba(238, 241, 247, 0.75);
+    --light-positive: #16a34a;
+    --light-positive-rgb: 22, 163, 74;
+    --light-negative: #dc2626;
+    --light-negative-rgb: 220, 38, 38;
+    --light-neutral: #64748b;
+    --light-neutral-rgb: 100, 116, 139;
+
+    /* ===== Dark Theme palette (premium slate/navy) ===== */
+    --dark-bg: #0a0f1c;
+    --dark-bg-rgb: 10, 15, 28;
+    --dark-card-bg: #131a2b;
+    --dark-card-bg-rgb: 19, 26, 43;
+    --dark-text: #e8eefb;
+    --dark-text-secondary: #94a3b8;
+    --dark-primary: #818cf8;
+    --dark-primary-rgb: 129, 140, 248;
+    --dark-secondary: #6366f1;
+    --dark-accent: #38bdf8;
+    --dark-danger: #f87171;
+    --dark-success: #34d399;
+    --dark-warning: #fbbf24;
+    --dark-info: #60a5fa;
+    --dark-border: #24304a;
+    --dark-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+    --dark-hover: rgba(129, 140, 248, 0.08);
+    --dark-active: rgba(129, 140, 248, 0.14);
+    --dark-chart-grid: rgba(148, 163, 184, 0.12);
+    --dark-overlay: rgba(10, 15, 28, 0.72);
+    --dark-positive: #34d399;
+    --dark-positive-rgb: 52, 211, 153;
+    --dark-negative: #f87171;
+    --dark-negative-rgb: 248, 113, 113;
+    --dark-neutral: #94a3b8;
+    --dark-neutral-rgb: 148, 163, 184;
+
+    /* ===== Design tokens (theme-independent) ===== */
+    --radius-sm: 8px;
+    --radius: 12px;
+    --radius-lg: 16px;
+    --radius-pill: 999px;
+
+    --space-1: 0.25rem;
+    --space-2: 0.5rem;
+    --space-3: 0.75rem;
+    --space-4: 1rem;
+    --space-5: 1.5rem;
+    --space-6: 2rem;
+
+    --font-sans: 'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* ===== Light Theme mapping ===== */
+[data-theme="light"] {
+    --bg-color: var(--light-bg);
+    --bg-color-rgb: var(--light-bg-rgb);
+    --card-bg: var(--light-card-bg);
+    --card-bg-rgb: var(--light-card-bg-rgb);
+    --text-color: var(--light-text);
+    --text-secondary: var(--light-text-secondary);
+    --primary-color: var(--light-primary);
+    --primary-color-rgb: var(--light-primary-rgb);
+    --secondary-color: var(--light-secondary);
+    --accent-color: var(--light-accent);
+    --danger-color: var(--light-danger);
+    --success-color: var(--light-success);
+    --warning-color: var(--light-warning);
+    --info-color: var(--light-info);
+    --border-color: var(--light-border);
+    --shadow: var(--light-shadow);
+    --hover-bg: var(--light-hover);
+    --active-bg: var(--light-active);
+    --chart-grid: var(--light-chart-grid);
+    --overlay-bg: var(--light-overlay);
+    --positive-color: var(--light-positive);
+    --positive-color-rgb: var(--light-positive-rgb);
+    --negative-color: var(--light-negative);
+    --negative-color-rgb: var(--light-negative-rgb);
+    --neutral-color: var(--light-neutral);
+    --neutral-color-rgb: var(--light-neutral-rgb);
+
+    /* Component colors */
+    --navbar-bg: #ffffff;
+    --navbar-text: #0f172a;
+    --card-header-bg: transparent;
+    --table-header-bg: #f1f5f9;
+    --table-border: #e6ebf2;
+    --table-hover: rgba(79, 70, 229, 0.04);
+    --footer-bg: #ffffff;
+    --footer-text: #64748b;
+    --input-bg: #ffffff;
+    --input-border: #cbd5e1;
+    --input-text: #0f172a;
+    --button-text: #ffffff;
+    --code-bg: #f1f5f9;
+    --code-text: #1e293b;
+    --tooltip-bg: #ffffff;
+    --tooltip-text: #0f172a;
+
+    /* Elevation */
+    --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.06);
+    --shadow-md: 0 4px 16px rgba(15, 23, 42, 0.06);
+    --shadow-hover: 0 16px 40px rgba(15, 23, 42, 0.12);
+    --ring: 0 0 0 3px rgba(var(--primary-color-rgb), 0.3);
+
+    /* Brand gradient */
+    --gradient: linear-gradient(135deg, #4f46e5 0%, #0ea5e9 100%);
+    --gradient-soft: linear-gradient(135deg, rgba(79, 70, 229, 0.08), rgba(14, 165, 233, 0.08));
+}
+
+/* ===== Dark Theme mapping ===== */
+[data-theme="dark"] {
+    --bg-color: var(--dark-bg);
+    --bg-color-rgb: var(--dark-bg-rgb);
+    --card-bg: var(--dark-card-bg);
+    --card-bg-rgb: var(--dark-card-bg-rgb);
+    --text-color: var(--dark-text);
+    --text-secondary: var(--dark-text-secondary);
+    --primary-color: var(--dark-primary);
+    --primary-color-rgb: var(--dark-primary-rgb);
+    --secondary-color: var(--dark-secondary);
+    --accent-color: var(--dark-accent);
+    --danger-color: var(--dark-danger);
+    --success-color: var(--dark-success);
+    --warning-color: var(--dark-warning);
+    --info-color: var(--dark-info);
+    --border-color: var(--dark-border);
+    --shadow: var(--dark-shadow);
+    --hover-bg: var(--dark-hover);
+    --active-bg: var(--dark-active);
+    --chart-grid: var(--dark-chart-grid);
+    --overlay-bg: var(--dark-overlay);
+    --positive-color: var(--dark-positive);
+    --positive-color-rgb: var(--dark-positive-rgb);
+    --negative-color: var(--dark-negative);
+    --negative-color-rgb: var(--dark-negative-rgb);
+    --neutral-color: var(--dark-neutral);
+    --neutral-color-rgb: var(--dark-neutral-rgb);
+
+    /* Component colors */
+    --navbar-bg: #0e1424;
+    --navbar-text: #e8eefb;
+    --card-header-bg: transparent;
+    --table-header-bg: #182338;
+    --table-border: #223049;
+    --table-hover: rgba(129, 140, 248, 0.07);
+    --footer-bg: #0e1424;
+    --footer-text: #94a3b8;
+    --input-bg: #101a2e;
+    --input-border: #2b3a57;
+    --input-text: #e8eefb;
+    --button-text: #ffffff;
+    --code-bg: #101a2e;
+    --code-text: #e8eefb;
+    --tooltip-bg: #182338;
+    --tooltip-text: #e8eefb;
+
+    /* Elevation */
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+    --shadow-md: 0 4px 18px rgba(0, 0, 0, 0.4);
+    --shadow-hover: 0 18px 44px rgba(0, 0, 0, 0.6);
+    --ring: 0 0 0 3px rgba(var(--primary-color-rgb), 0.4);
+
+    /* Brand gradient */
+    --gradient: linear-gradient(135deg, #818cf8 0%, #38bdf8 100%);
+    --gradient-soft: linear-gradient(135deg, rgba(129, 140, 248, 0.12), rgba(56, 189, 248, 0.12));
+}
+
+/* Theme Transition */
+* {
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Accessible keyboard focus indicator */
+:focus-visible {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 2px;
+    border-radius: 6px;
+}
+
+/* Respect users who prefer reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.001ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.001ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+/* Theme Switcher Styles */
+.theme-switcher {
+    display: flex;
+    align-items: center;
+    margin-left: auto;
+}
+
+.theme-toggle {
+    background: transparent;
+    border: 1px solid var(--border-color);
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    color: var(--text-color);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.theme-toggle:hover {
+    background-color: var(--hover-bg);
+    border-color: var(--primary-color);
+    transform: scale(1.05);
+}
+
+.theme-toggle:active {
+    transform: scale(0.95);
+}
+
+/* Show/hide icons based on current theme */
+[data-theme="dark"] .theme-toggle .fa-sun {
+    display: block;
+}
+
+[data-theme="dark"] .theme-toggle .fa-moon {
+    display: none;
+}
+
+[data-theme="light"] .theme-toggle .fa-sun {
+    display: none;
+}
+
+[data-theme="light"] .theme-toggle .fa-moon {
+    display: block;
+}
+
+/* ===== Bootstrap Overrides ===== */
+.btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    color: var(--button-text);
+}
+
+.btn-secondary {
+    background-color: var(--secondary-color);
+    border-color: var(--secondary-color);
+    color: var(--button-text);
+}
+
+.btn-danger {
+    background-color: var(--danger-color);
+    border-color: var(--danger-color);
+    color: var(--button-text);
+}
+
+.btn-success {
+    background-color: var(--success-color);
+    border-color: var(--success-color);
+    color: var(--button-text);
+}
+
+.btn-outline-primary {
+    color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--primary-color);
+    color: var(--button-text);
+}
+
+.card {
+    background-color: var(--card-bg);
+    border-color: var(--border-color);
+    box-shadow: var(--shadow);
+}
+
+.card-header {
+    background-color: var(--card-header-bg);
+    border-bottom-color: var(--border-color);
+    color: var(--text-color);
+}
+
+.form-control,
+.form-select {
+    background-color: var(--input-bg);
+    border-color: var(--input-border);
+    color: var(--input-text);
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 0.2rem rgba(var(--primary-color-rgb), 0.2);
+    background-color: var(--input-bg);
+    color: var(--input-text);
+}
+
+.form-control::placeholder {
+    color: var(--text-secondary);
+    opacity: 0.7;
+}
+
+.text-primary {
+    color: var(--primary-color) !important;
+}
+
+.text-secondary {
+    color: var(--text-secondary) !important;
+}
+
+.text-success {
+    color: var(--success-color) !important;
+}
+
+.text-danger {
+    color: var(--danger-color) !important;
+}
+
+.bg-dark {
+    background-color: var(--navbar-bg) !important;
+}
+
+.navbar-dark .navbar-nav .nav-link {
+    color: var(--navbar-text);
+}
+
+/* ===== Common Elements ===== */
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: var(--font-sans);
+}
+
+a {
+    color: var(--primary-color);
+    text-decoration: none;
+}
+
+a:hover {
+    color: var(--secondary-color);
+    text-decoration: underline;
+}
+
+/* ===== Utility Classes ===== */
+.positive {
+    color: var(--positive-color) !important;
+}
+
+.negative {
+    color: var(--negative-color) !important;
+}
+
+.neutral {
+    color: var(--neutral-color) !important;
+}
