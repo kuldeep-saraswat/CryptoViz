@@ -61,7 +61,7 @@ Nothing needs port 5000 open: gunicorn binds a unix socket, not a TCP port.
 ssh -i /path/to/key.pem ubuntu@<instance-public-dns>
 
 sudo apt-get update && sudo apt-get install -y git
-git clone https://github.com/iPriyadarshi/CryptoViz.git
+git clone https://github.com/kuldeep-saraswat/CryptoViz.git
 cd CryptoViz
 ```
 

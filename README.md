@@ -11,7 +11,7 @@ market sentiment for the top cryptocurrencies into one interactive dashboard. It
 scrapes market data, stores it in SQLite, and serves both the REST API and the
 frontend from a single Flask application.
 
-![Top Gainers](https://github.com/iPriyadarshi/CryptoViz/blob/main/docs/images/top-gainers-cryptoviz.png)
+![Top Gainers](docs/images/top-gainers-cryptoviz.png)
 
 ## Features
 
@@ -30,7 +30,7 @@ Requires [uv](https://docs.astral.sh/uv/) — it manages the Python version and
 the dependencies, so nothing else needs installing.
 
 ```bash
-git clone https://github.com/iPriyadarshi/CryptoViz.git
+git clone https://github.com/kuldeep-saraswat/CryptoViz.git
 cd CryptoViz
 
 cp .env.example .env      # every value has a working default
@@ -253,7 +253,7 @@ See **[docs/DEPLOYMENT.md](docs/DEPLOYMENT.md)** for the full EC2 guide. The
 short version, on a fresh Ubuntu instance:
 
 ```bash
-git clone https://github.com/iPriyadarshi/CryptoViz.git
+git clone https://github.com/kuldeep-saraswat/CryptoViz.git
 cd CryptoViz
 sudo bash deploy/bootstrap.sh
 ```
