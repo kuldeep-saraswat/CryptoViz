@@ -1,6 +1,6 @@
 [Unit]
 Description=CryptoViz web server (gunicorn)
-Documentation=https://github.com/iPriyadarshi/CryptoViz
+Documentation=https://github.com/kuldeep-saraswat/CryptoViz/blob/main/docs/DEPLOYMENT.md
 After=network-online.target
 Wants=network-online.target
 

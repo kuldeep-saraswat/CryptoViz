@@ -1,6 +1,6 @@
 [Unit]
 Description=CryptoViz scraper worker (price, sentiment, top gainers)
-Documentation=https://github.com/iPriyadarshi/CryptoViz
+Documentation=https://github.com/kuldeep-saraswat/CryptoViz/blob/main/docs/DEPLOYMENT.md
 After=network-online.target
 Wants=network-online.target
 

@@ -249,6 +249,10 @@ documented in `.env.example`. Every value has a working default.
 
 ## Deployment
 
+> **Deployment status:** this repository is not currently deployed, and there is
+> no public instance of it. To run CryptoViz on a server, deploy your own
+> instance by following [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md).
+
 See **[docs/DEPLOYMENT.md](docs/DEPLOYMENT.md)** for the full EC2 guide. The
 short version, on a fresh Ubuntu instance:
 
@@ -280,9 +284,21 @@ so the suite is fast and works offline.
 3. Commit your changes
 4. Push and open a Pull Request
 
+## Maintainer
+
+This repository is maintained by **Kuldeep Saraswat**
+([@kuldeep-saraswat](https://github.com/kuldeep-saraswat)).
+
+## Original project
+
+This repository is based on the original
+[CryptoViz](https://github.com/iPriyadarshi/CryptoViz) project, created by
+Priyadarshi Kumar, Kuldeep Saraswat and Aaditya Raj. The codebase was imported
+from that project; credit for the original work belongs to its contributors.
+
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT — see [LICENSE](LICENSE). The original copyright notice is retained.
 
 ---
 
