@@ -202,8 +202,8 @@
                     <div class="col-lg-6">
                         <div class="info-panel">
                             <h3>Market data</h3>
-                            <p>Prices, market cap and volume are scraped from CoinMarketCap, with the CoinGecko API as
-                                a fallback when the primary source is unavailable. Readings are recorded roughly every
+                            <p>Prices, market cap and volume come from the CoinGecko API; if a request fails, that
+                                reading is skipped rather than filled in. Readings are recorded roughly every
                                 five minutes and kept for a full year - that rolling history is what powers the
                                 trend, volatility and correlation views. Long-range charts are averaged into
                                 hourly or daily points so a year-long view stays readable.</p>

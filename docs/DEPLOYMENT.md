@@ -48,8 +48,8 @@ Internet ──▶ nginx :80 ──┬──▶ /css /js /assets ──▶ files
 | HTTP  | 80   | `0.0.0.0/0`      | Public site                                     |
 | HTTPS | 443  | `0.0.0.0/0`      | Only if you set up TLS (section 7)              |
 
-Leave outbound fully open — the worker needs to reach CoinMarketCap, CoinGecko,
-Reddit and the news sites.
+Leave outbound fully open — the worker needs to reach CoinGecko, Reddit, the
+news sites and the Fear & Greed Index (alternative.me).
 
 Nothing needs port 5000 open: gunicorn binds a unix socket, not a TCP port.
 
@@ -251,7 +251,7 @@ undone.
 ### Inspecting the database
 
 ```bash
-sudo apt-get install -y sqlite3
+# sqlite3 is installed by bootstrap.sh
 sudo -u cryptoviz sqlite3 /var/lib/cryptoviz/crypto.db
 
 sqlite> SELECT COUNT(*), MIN(timestamp), MAX(timestamp) FROM crypto_prices;

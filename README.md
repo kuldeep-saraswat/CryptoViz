@@ -11,6 +11,9 @@ market sentiment for the top cryptocurrencies into one interactive dashboard. It
 scrapes market data, stores it in SQLite, and serves both the REST API and the
 frontend from a single Flask application.
 
+**Live demo:** [http://3.109.154.93/](http://3.109.154.93/) — served over HTTP;
+HTTPS is not configured yet.
+
 ![Top Gainers](docs/images/top-gainers-cryptoviz.png)
 
 ## Features
@@ -249,9 +252,26 @@ documented in `.env.example`. Every value has a working default.
 
 ## Deployment
 
-> **Deployment status:** this repository is not currently deployed, and there is
-> no public instance of it. To run CryptoViz on a server, deploy your own
-> instance by following [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md).
+### Live deployment
+
+This repository is deployed independently at
+**[http://3.109.154.93/](http://3.109.154.93/)**, set up with the scripts in
+`deploy/` as described in [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md).
+
+| Component | Details |
+|---|---|
+| Hosting | AWS EC2, `ap-south-1` (Mumbai), `t3.small` |
+| OS | Ubuntu Server 24.04 LTS |
+| Web server | nginx (HTTP on port 80) — **HTTPS is not configured** |
+| App server | gunicorn running the Flask app over a unix socket |
+| Processes | systemd units `cryptoviz-web` (site + API) and `cryptoviz-worker` (scrapers) |
+| Python | 3.14, installed by uv |
+| Database | SQLite at `/var/lib/cryptoviz/crypto.db` |
+| App directory | `/opt/cryptoviz` |
+| Health check | [`/healthz`](http://3.109.154.93/healthz) returns `{"status": "ok"}` |
+| Provisioning | `deploy/bootstrap.sh`; updates via `deploy/update.sh` |
+
+### Deploy your own instance
 
 See **[docs/DEPLOYMENT.md](docs/DEPLOYMENT.md)** for the full EC2 guide. The
 short version, on a fresh Ubuntu instance:
