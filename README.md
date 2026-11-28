@@ -11,7 +11,7 @@ market sentiment for the top cryptocurrencies into one interactive dashboard. It
 scrapes market data, stores it in SQLite, and serves both the REST API and the
 frontend from a single Flask application.
 
-**Live demo:** [http://3.109.154.93/](http://3.109.154.93/) — served over HTTP;
+**Live demo:** [CryptoViz](http://3.109.154.93/) — served over HTTP;
 HTTPS is not configured yet.
 
 ![Top Gainers](docs/images/top-gainers-cryptoviz.png)
@@ -311,11 +311,8 @@ This repository is maintained by **Kuldeep Saraswat**
 
 ## Original project
 
-This repository is based on the original
-[CryptoViz](https://github.com/iPriyadarshi/CryptoViz) project, created by
-Priyadarshi Kumar, Kuldeep Saraswat and Aaditya Raj. The codebase was imported
-from that project; credit for the original work belongs to its contributors.
-
+This repository is based on the project, created by
+Priyadarshi Kumar, Kuldeep Saraswat and Aaditya Raj.
 ## License
 
 MIT — see [LICENSE](LICENSE). The original copyright notice is retained.
